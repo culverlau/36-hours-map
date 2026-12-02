@@ -925,6 +925,13 @@
  },
  {
   "source": "infatuation",
+  "city": "Houston",
+  "url": "https://www.theinfatuation.com/houston/guides/best-houston-restaurants",
+  "label": "Houston Restaurants",
+  "main": true
+ },
+ {
+  "source": "infatuation",
   "city": "Philadelphia",
   "url": "https://www.theinfatuation.com/philadelphia/guides/the-best-restaurants-in-philadelphia",
   "label": "The Best Restaurants In Philadelphia",
@@ -998,13 +1005,6 @@
   "city": "Tulsa",
   "url": "https://www.theinfatuation.com/tulsa/guides/best-restaurants-tulsa",
   "label": "Restaurants Tulsa",
-  "main": true
- },
- {
-  "source": "infatuation",
-  "city": "Houston",
-  "url": "https://www.theinfatuation.com/houston/guides/best-houston-restaurants",
-  "label": "Houston Restaurants",
   "main": true
  },
  {
